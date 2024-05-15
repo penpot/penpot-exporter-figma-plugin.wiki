@@ -1,6 +1,6 @@
 ### **Step 1: Import Fonts into Penpot**
 
-Start by importing all the custom fonts detected in your Figma file into Penpot. You can learn how to do this by following the detailed instructions provided [[here](https://help.penpot.app/user-guide/custom-fonts/)](https://help.penpot.app/user-guide/custom-fonts/).
+Start by importing all the custom fonts detected in your Figma file into Penpot. You can learn how to do this by following the detailed instructions provided [here](https://help.penpot.app/user-guide/custom-fonts/).
 
 ### **Step 2: Create a New Project in Penpot**
 
