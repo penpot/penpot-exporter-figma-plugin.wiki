@@ -1,6 +1,7 @@
 ## Exporting a Figma file connected to a library
 
-When exporting a Figma file that is connected to a library and importing it into Penpot, **the instances that references components from the library will be added as orphan instances** to the Penpot file.
+When exporting a Figma file that is connected to a library and importing it into Penpot, **the instances that references components from the library will be added as orphan instances** to the Penpot file. Therefore, we recommend **exporting your libraries**, publishing them as [shared libraries](https://help.penpot.app/user-guide/libraries/#shared-libraries), and adding them to the related files in Penpot to continue using assets from the library.
+
 
 The color and text styles from the library will also be available in the file. However, variables will not be saved as this feature is currently not available in Penpot, though their values will still be visible.
 
