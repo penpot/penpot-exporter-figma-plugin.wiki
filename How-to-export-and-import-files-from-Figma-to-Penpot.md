@@ -6,3 +6,8 @@
 
 ![Untitled](https://github.com/penpot/penpot-exporter-figma-plugin/assets/165997885/fc8581b0-0160-42bc-a763-6d962c409a82)
 
+
+https://github.com/penpot/penpot-exporter-figma-plugin/assets/165997885/53d060d6-a4e1-4e3f-9418-c750384c0a16
+
+
+
