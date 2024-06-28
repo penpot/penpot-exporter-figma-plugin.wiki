@@ -4,8 +4,6 @@ When exporting a Figma file that is connected to a library and importing it into
 
 The color and text styles from the library will also be available in the file. However, variables will not be saved as this feature is currently not available in Penpot, though their values will still be visible.
 
-👉 Before exporting, ensure that all the libraries you want to include in the file are added to the Assets panel in Figma. If any libraries are missing, the main components from those libraries will lose their connection to the instances once the file is imported into Penpot.
-
 ## Exporting a library
 
 When exporting a library, the file will retain its page structure, components, variants (displayed as main components) and local styles (colors and texts). Although variables will not be saved, their values will still be visible in Penpot.
