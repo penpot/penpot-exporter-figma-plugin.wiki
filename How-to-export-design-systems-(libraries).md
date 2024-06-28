@@ -1,6 +1,6 @@
 ## Exporting a Figma file connected to a library
 
-When exporting a Figma file that is connected to a library and importing it into Penpot, **the main components from the library will be added to a separate page** within the design file, named **“External Components.”** You can use the main components to modify instances or push changes from an instance to the main components. 
+When exporting a Figma file that is connected to a library and importing it into Penpot, **the instances that references components from the library will be added as orphan instances** to the Penpot file.
 
 The color and text styles from the library will also be available in the file. However, variables will not be saved as this feature is currently not available in Penpot, though their values will still be visible.
 
