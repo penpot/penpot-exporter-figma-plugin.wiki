@@ -1,6 +1,6 @@
 # Exporting Figma Files with External Libraries
 
-Starting with version **0.19**, the process for maintaining connections between a Figma file and its external library has been improved. By using a **File ID linking system**, you can ensure that component instances remain connected to the library in Penpot rather than becoming "orphan instances."
+Starting with version **0.19**, the process for maintaining connections between a Figma file and its external library has been improved. By exporting the external libraries first and link them via their **Penpot URL**, you can ensure that component instances remain connected to the library in Penpot rather than becoming "orphan instances".
 
 > **New to Penpot?** If you are unfamiliar with how libraries work in Penpot, we recommend visiting the [Penpot Help Center: Design Systems & Libraries](https://help.penpot.app/user-guide/design-systems/libraries/) to learn the basics.
 
@@ -28,11 +28,9 @@ The library must exist in Penpot before you can link design files to it.
 
 3. Open the file in Penpot and look at your browser’s address bar.
 
-4. **Copy the File ID:** Locate the `file-id=` parameter in the URL and copy the alphanumeric string following it.
+4. Copy the complete URL of your design system.
 
    > **URL Example:** `https://design.penpot.app/#/workspace?team-id=...&file-id=**115ba52a-c46a-8039-8007-6a781292e01a**&page-id=...`
-   >
-   > **The ID you need:** `115ba52a-c46a-8039-8007-6a781292e01a`
 
 <img width="1398" height="54" alt="Screenshot 2026-01-14 at 15 55 33" src="https://github.com/user-attachments/assets/44da8b4d-7199-4c6e-9806-2f8c4b3218f1" />
 
