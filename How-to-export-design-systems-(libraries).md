@@ -32,7 +32,7 @@ The library must exist in Penpot before you can link design files to it.
 
    > **URL Example:** `https://design.penpot.app/#/workspace?team-id=...&file-id=**115ba52a-c46a-8039-8007-6a781292e01a**&page-id=...`
 
-<img width="1398" height="54" alt="Screenshot 2026-01-14 at 15 55 33" src="https://github.com/user-attachments/assets/44da8b4d-7199-4c6e-9806-2f8c4b3218f1" />
+<img width="1096" height="48" alt="Screenshot 2026-01-19 at 11 49 51" src="https://github.com/user-attachments/assets/81910db1-21f6-4ff8-8817-3cb7ca6c6a13" />
 
 ### Step 3: Link and Export Design Files
 
