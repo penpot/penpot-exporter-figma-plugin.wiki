@@ -1,8 +1,10 @@
 # Exporting Figma Files with External Libraries
 
-Starting with version **0.19**, the process for maintaining connections between a Figma file and its external library has been improved. By exporting the external libraries first and link them via their **Penpot URL**, you can ensure that component instances remain connected to the library in Penpot rather than becoming "orphan instances".
+> 💡 This is an advanced feature of the Penpot Exporter Plugin, if this is the first time you use the plugin we recommend to first export a file without taking into account this guide.
 
 > **New to Penpot?** If you are unfamiliar with how libraries work in Penpot, we recommend visiting the [Penpot Help Center: Design Systems & Libraries](https://help.penpot.app/user-guide/design-systems/libraries/) to learn the basics.
+
+Starting with version **0.19**, the process for maintaining connections between a Figma file and its external library has been improved. By exporting the external libraries first and link them via their **Penpot URL**, you can ensure that component instances remain connected to the library in Penpot rather than becoming "orphan instances".
 
 ### Step 1: Synchronize Figma Files
 
