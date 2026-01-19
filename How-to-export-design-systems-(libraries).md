@@ -36,13 +36,13 @@ The library must exist in Penpot before you can link design files to it.
 
 ### Step 3: Link and Export Design Files
 
-Once you have the File ID from Penpot, you can export your design files. You can import as many files as you want that were linked to that design system; you just need to repeat this process for each one using the same ID.
+Once you have the URL from Penpot, you can export your design files. You can import as many files as you want that were linked to that design system; you just need to repeat this process for each one using the same URL.
 
 1. In Figma, open the **Design File** that uses the library.
 
 2. Open the Penpot plugin and navigate to the **External Libraries** section.
 
-3. **Paste the File ID** you copied from Penpot into the corresponding field.
+3. **Paste the URL** you copied from Penpot into the corresponding field.
 
 <img width="548" height="441" alt="Screenshot 2026-01-14 at 15 56 43" src="https://github.com/user-attachments/assets/a056fda8-2f11-4671-980e-bf674e90991f" />
 
