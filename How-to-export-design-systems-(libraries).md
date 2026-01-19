@@ -44,7 +44,7 @@ Once you have the URL from Penpot, you can export your design files. You can imp
 
 3. **Paste the URL** you copied from Penpot into the corresponding field.
 
-<img width="548" height="441" alt="Screenshot 2026-01-14 at 15 56 43" src="https://github.com/user-attachments/assets/a056fda8-2f11-4671-980e-bf674e90991f" />
+<img width="553" height="452" alt="Screenshot 2026-01-19 at 11 52 38" src="https://github.com/user-attachments/assets/92cf14a2-ade8-4846-8e62-8756d13b0d2e" />
 
 4. Export the design file.
 
